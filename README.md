@@ -12,9 +12,9 @@
 
 | Anggota       | Tugas Fitur                      |
 | :------------ | :------------------------------- |
-| Fahri (Ketua) | Setup Repo, Menu Utama, & Create |
-| Gilang        | Read & Search                    |
-| Danilo        | Update & Delete                  |
+| Fahri (Ketua) | Setup Repo, Tipe Data & Fungsi Bantu Input, Fitur Create, serta Evaluasi Error & Debugging |
+| Gilang        | Read (Daftar & Detail Produk), Search, Fungsi Bantu Konfirmasi (Y/N), & Return |
+| Danilo        | Menu Utama, Proses & Update Transaksi Kasir, Daftar Produk, serta Update & Delete |
 
 ## Cara Menjalankan Program
 
